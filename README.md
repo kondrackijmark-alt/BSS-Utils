@@ -1,30 +1,43 @@
 # 🐝 BSS Utils
 
-**A Windows companion for Bee Swarm Simulator** · Windows x64 · English & Русский
+**Bee Swarm Simulator companion for Windows x64** · English & Русский
 
-Keep your eyes on the field during a boost. BSS Utils reads the visible game HUD and puts buff stacks, star timers, and collection rates next to your cursor. You can also pin the overlay to the screen and hide anything you don’t need.
+See your buff stacks, star timers and collection rates while you follow tokens around the field. Keep some indicators near your cursor and pin others to the edges of the screen.
 
-**[Download BSS Utils for Windows](https://github.com/kondrackijmark-alt/BSS-Utils/releases/latest)** · [Default keys](#default-keys) · [Troubleshooting](#troubleshooting)
+**[Download BSS Utils 1.9 for Windows](https://github.com/kondrackijmark-alt/BSS-Utils/releases/download/v1.9/BSS-Utils-1.9.exe)** · [Release notes](https://github.com/kondrackijmark-alt/BSS-Utils/releases/latest) · [All trackers](TRACKERS.md) · [Default keys](#default-keys)
 
-![BSS Utils overlay settings with twelve configurable trackers](overlay.png)
+![Choose a buff from the Bee abilities category](overlay.png)
 
-## Start in a minute
+## Build your overlay
 
-1. Open the latest release and download the **.exe** under **Assets**. No installer is required.
-2. Run BSS Utils and open Bee Swarm Simulator in Roblox Player.
-3. In **Overlay**, choose **Cursor** or **Screen**. Select a tracker to adjust its position, size, and background. Use **Preview** to check the layout for five seconds.
-4. Return to the game with the buff bar visible. Switch languages anytime in **Settings**.
+1. Run **BSS-Utils-1.9.exe** and open Bee Swarm Simulator in Roblox Player. No installer is required.
+2. In **Overlay**, click **Categories**. Expand a group, then click the gear beside a buff. Choose **Add to HUD** or pick one of the eight direction arrows directly.
+3. Set the anchor, size and background for that tracker. Choose whether to show stacks and a timer where available. **Preview** shows your layout for five seconds.
+4. Find everything you selected in **On my HUD**. Use **Remove** to take an indicator off the overlay. **Original trackers** keeps all twelve earlier indicators together.
+5. Return to the game with the buff bar visible. Switch languages in **Settings**.
 
-> **Updating?** Choose **Settings → Exit BSS Utils** before launching a new version. Closing the window keeps the app running in the system tray.
+> **Updating from 1.6–1.8?** Choose **Settings → Exit BSS Utils** in the previous version first. Closing its window sends it to the system tray. The new trackers start disabled so your existing layout stays in place.
+
+<details>
+<summary>See the enabled list and per-buff controls</summary>
+
+![The On my HUD list](my-hud.png)
+
+![Blue Boost position, size, background, stacks and timer](tracker-settings.png)
+
+</details>
 
 ## What to watch
 
 | During a boost | Trackers |
 | --- | --- |
-| Check your combo and movement speed | Gummyball, Gummyball Combo, Haste |
-| Keep an eye on precision and combat buffs | Precision, Precise Mark, Stinger |
-| Time your next move | Gummy Star, Pop Star, Scorching Star, Flame Fuel |
-| Compare collection rates | Pollen per second and honey per second, with compact numbers |
+| Short buffs and combos | Focus, Melody, Rage, Blue Boost, Bomb Combo, Gummyball Combo |
+| Timed items | Stinger, Oil, Enzymes, Glue, extracts and Super Smoothie |
+| Nectar and field bonuses | Five nectar types, Field Winds, Cloud Boost and Market Boost |
+| Long boosts and events | Balloon Blessing, Wealth Clock, Sticker Stack and Mondo Chick Blessing |
+| Collection rates | Pollen and honey per second, with separate precision settings from 2 to 6 digits |
+
+The [full catalog](TRACKERS.md) includes 109 effect trackers and two collection rates. Tracking runs locally against the visible game HUD. The app uses the icon to identify an effect and the fill boundary to estimate time remaining. A dash means the boundary is unreadable. Some effects only show an icon or stack count because their duration varies.
 
 **Try this layout** — Put your star timer above the cursor, Precision to the left, and honey per second below. Hide the rest for a clearer view of tokens.
 
@@ -36,8 +49,9 @@ Keep your eyes on the field during a boost. BSS Utils reads the visible game HUD
 | **C** | Toggle auto stingers |
 | **F6** | Toggle the auto clicker |
 | **F8** | Pause or resume keybinds |
+| **Ctrl + Alt + F12** | Stop automation and keybinds |
 
-Change shortcuts or add custom mappings in **Keybinds**. In **Automation**, choose a stinger slot from **1–7** and either one or three uses per 30 seconds. A burst spaces uses 1.2 seconds apart. The optional guard skips a new cycle when it detects an active stinger.
+Change shortcuts or add custom mappings in **Keybinds**. In **Automation**, choose a stinger slot from **1–7** and either one or three uses every **29.5 seconds**. The three-use burst spaces presses **1.2 seconds** apart. The schedule runs independently of visual detection. Hold the left mouse button to pause the auto clicker.
 
 ## Laptop power controls
 
@@ -47,9 +61,13 @@ Power changes apply across Windows and persist after you exit. **Restore** retur
 
 ## Troubleshooting
 
-- **Missing or incorrect buffs?** Keep the HUD unobstructed and use **Overlay → Calibrate** with a tile from your game. Game updates and display scaling can affect visual detection.
+- **Missing or incorrect buffs?** Keep the HUD unobstructed and open the gear next to that effect. Choose **Calibrate**, select its tile in the game capture and click **Save sample**. The sample stays on your PC.
 - **Windows rejected a power setting?** Open **Power → Diagnostics → Copy report** immediately after the error. Review the report before sharing it in a [bug report](https://github.com/kondrackijmark-alt/BSS-Utils/issues).
 - **Can’t find the window?** Double-click the BSS Utils icon in the Windows system tray.
+
+## References
+
+Effect names, timing references and icon samples come from the [Bee Swarm Simulator Wiki contributors](https://bee-swarm-simulator.fandom.com/wiki/Buffs_%26_Debuffs), including the [Nectar](https://bee-swarm-simulator.fandom.com/wiki/Nectar) and [Jelly Beans](https://bee-swarm-simulator.fandom.com/wiki/Jelly_Beans) pages. Reference images are cropped or simplified for small tiles and detection. Bee Swarm Simulator artwork belongs to its respective owners.
 
 ---
 
