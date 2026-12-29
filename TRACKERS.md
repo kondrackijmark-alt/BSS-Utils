@@ -1,8 +1,8 @@
-# BSS Utils 1.9 · Tracker catalog
+# BSS Utils 2.0 · Tracker catalog
 
 [Back to setup](README.md)
 
-Open **Overlay → Categories** and select a gear to add an effect. The first section, **On my HUD**, lists every enabled tracker. Each one can use its own anchor, position, size and background.
+Open **Overlay** and select a gear to add an effect. The first section, **On my HUD**, lists every enabled tracker. Each one can use its own anchor, position, size and background.
 
 Timers are estimates based on visible fill. Long timers can change in large steps because the game bar is only a few pixels tall. A blank column means that readout is unavailable.
 
@@ -90,15 +90,54 @@ Precision supports stacks. Flame Fuel supports a timer. Both rate counters have 
 | Refreshing Nectar |  |  |
 | Satisfying Nectar |  |  |
 
-## Fields & winds
+## Winds & clouds
 
 | Effect | Stacks | Timer |
 | --- | :---: | :---: |
 | Cloud Boost |  |  |
 | Cloud Boost+ |  |  |
-| Field Winds | ✓ | ✓ |
-| Market Boost |  | ✓ |
-| Pine Tree Boost | ✓ | ✓ |
+| Bamboo Field Winds | ✓ | ✓ |
+| Blue Flower Field Winds | ✓ | ✓ |
+| Cactus Field Winds | ✓ | ✓ |
+| Clover Field Winds | ✓ | ✓ |
+| Coconut Field Winds | ✓ | ✓ |
+| Dandelion Field Winds | ✓ | ✓ |
+| Hub Field Winds | ✓ | ✓ |
+| Mountain Top Field Winds | ✓ | ✓ |
+| Mushroom Field Winds | ✓ | ✓ |
+| Pepper Patch Winds | ✓ | ✓ |
+| Pine Tree Forest Winds | ✓ | ✓ |
+| Pineapple Patch Winds | ✓ | ✓ |
+| Pumpkin Patch Winds | ✓ | ✓ |
+| Rose Field Winds | ✓ | ✓ |
+| Spider Field Winds | ✓ | ✓ |
+| Strawberry Field Winds | ✓ | ✓ |
+| Stump Field Winds | ✓ | ✓ |
+| Sunflower / Brick Winds | ✓ | ✓ |
+
+## Field boosts
+
+| Effect | Stacks | Timer |
+| --- | :---: | :---: |
+| Bamboo Field Boost | ✓ | ✓ |
+| Blue Flower Field Boost | ✓ | ✓ |
+| Cactus Field Boost | ✓ | ✓ |
+| Clover Field Boost | ✓ | ✓ |
+| Coconut Field Boost | ✓ | ✓ |
+| Dandelion Field Boost | ✓ | ✓ |
+| Hub Field Boost | ✓ | ✓ |
+| Mountain Top Field Boost | ✓ | ✓ |
+| Mushroom Field Boost | ✓ | ✓ |
+| Pepper Patch Boost | ✓ | ✓ |
+| Pine Tree Forest Boost | ✓ | ✓ |
+| Pineapple Patch Boost | ✓ | ✓ |
+| Pumpkin Patch Boost | ✓ | ✓ |
+| Rose Field Boost | ✓ | ✓ |
+| Spider Field Boost | ✓ | ✓ |
+| Strawberry Field Boost | ✓ | ✓ |
+| Stump Field Boost | ✓ | ✓ |
+| Sunflower / Brick Boost | ✓ | ✓ |
+
 
 ## Quests & rewards
 
@@ -176,9 +215,18 @@ Precision supports stacks. Flame Fuel supports a timer. Both rate counters have 
 | Robo Bear Challenge |  | ✓ |
 | Spoiled Jelly Bean |  | ✓ |
 
+## Passive abilities
+
+Open **Abilities** to track progress and cooldowns above the hotbar. These 19 entries are separate from the active effects in **Overlay**.
+
+- **Supreme Star Amulet** — Guiding Star, Star Shower, Pop Star, Gummy Star, Scorching Star, Star Saw
+- **Masks** — Bubble Bombs, Diamond Drain, Ignite, X-Flame, Coin Scatter, Gummy Morph
+- **Coconut gear and belts** — Coconut Haste, Emergency Coconut Shield, Inspire Coconuts, Petal Storm, Combo Coconuts
+- **Guards** — Haste Pulser, Focus Pulser
+
 ## Recognition notes
 
-- The catalog groups repeated icons. Tabby Love and Tabby Blessing share one tracker. Field Winds uses the highest readable stack among recognized wind tiles. Field-specific icons can require a local sample.
+- The catalog groups repeated icons. Tabby Love and Tabby Blessing share one tracker. Each field has its own wind counter. Field-specific icons can require a local sample.
 - Flame Fuel uses the dark flame icon. With Flame Heat disabled, Flame Fuel can also recognize the older yellow reference.
 - Similar icons, a nearly depleted background, overlapping numbers and changes in game artwork can interfere with recognition. Use the calibration button on the affected tracker to save a new sample.
 - Some rare and seasonal effects have only been tested with reference images.

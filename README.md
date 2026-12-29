@@ -1,45 +1,42 @@
-# 🐝 BSS Utils
+# 🐝 BSS Utils 2.0
 
-**Bee Swarm Simulator companion for Windows x64** · English & Русский
+**A customizable Bee Swarm Simulator overlay for Windows x64** · English & Русский
 
-See your buff stacks, star timers and collection rates while you follow tokens around the field. Keep some indicators near your cursor and pin others to the edges of the screen.
+Keep your eyes on the field. Put a Gummy Star timer beside your cursor, pin honey per second to the edge of your screen, and see how close your next passive ability is to activating.
 
-**[Download BSS Utils 1.9 for Windows](https://github.com/kondrackijmark-alt/BSS-Utils/releases/download/v1.9/BSS-Utils-1.9.exe)** · [Release notes](https://github.com/kondrackijmark-alt/BSS-Utils/releases/latest) · [All trackers](TRACKERS.md) · [Default keys](#default-keys)
+**[Download BSS Utils 2.0 for Windows](https://github.com/kondrackijmark-alt/BSS-Utils/releases/download/v2.0/BSS-Utils-2.0.exe)** · [Release notes](https://github.com/kondrackijmark-alt/BSS-Utils/releases/tag/v2.0) · [163 trackers](TRACKERS.md) · [Default keys](#default-keys)
 
-![Choose a buff from the Bee abilities category](overlay.png)
+![Overlay with twelve selected trackers and individual field boosts](overlay.png)
 
-## Build your overlay
+## Set up your first overlay
 
-1. Run **BSS-Utils-1.9.exe** and open Bee Swarm Simulator in Roblox Player. No installer is required.
-2. In **Overlay**, click **Categories**. Expand a group, then click the gear beside a buff. Choose **Add to HUD** or pick one of the eight direction arrows directly.
-3. Set the anchor, size and background for that tracker. Choose whether to show stacks and a timer where available. **Preview** shows your layout for five seconds.
-4. Find everything you selected in **On my HUD**. Use **Remove** to take an indicator off the overlay. **Original trackers** keeps all twelve earlier indicators together.
-5. Return to the game with the buff bar visible. Switch languages in **Settings**.
+1. If an older version is running, choose **Settings → Exit BSS Utils**. Closing the window sends it to the tray.
+2. Run **BSS-Utils-2.0.exe** and open Bee Swarm Simulator in Roblox Player. No installer is required. Change the language in **Settings**.
+3. In **Overlay**, press **Ctrl + F** and type a field name in English or Russian. Pick its boost, its winds, or both. Each of the 18 fields has separate trackers.
+4. Click the gear to choose a position around your cursor or on the screen. Adjust size, background, stacks and timers individually. Use **Preview** to check the layout for five seconds.
 
-> **Updating from 1.6–1.8?** Choose **Settings → Exit BSS Utils** in the previous version first. Closing its window sends it to the system tray. The new trackers start disabled so your existing layout stays in place.
+**On my HUD** lists your selections. You can set the precision of pollen and honey per second independently from 2 to 6 significant digits.
 
-<details>
-<summary>See the enabled list and per-buff controls</summary>
+## Follow passive abilities
 
-![The On my HUD list](my-hud.png)
+**Abilities** reads the circular icons above the hotbar. White numbers show progress and red numbers show cooldowns. Search for a specific ability or use **Track all** to follow the visible ones across equipment changes.
 
-![Blue Boost position, size, background, stacks and timer](tracker-settings.png)
+![Abilities tab showing Supreme Star Amulet and mask passives](abilities.png)
 
-</details>
+## Automate hotbar items
 
-## What to watch
+In **Automation**, match each item to its in-game slot from **1–7**, then click the key box to assign a shortcut. The new item slots start empty. An **AUTO** badge marks each active slot while the overlay is visible.
 
-| During a boost | Trackers |
+| Item | When it runs |
 | --- | --- |
-| Short buffs and combos | Focus, Melody, Rage, Blue Boost, Bomb Combo, Gummyball Combo |
-| Timed items | Stinger, Oil, Enzymes, Glue, extracts and Super Smoothie |
-| Nectar and field bonuses | Five nectar types, Field Winds, Cloud Boost and Market Boost |
-| Long boosts and events | Balloon Blessing, Wealth Clock, Sticker Stack and Mondo Chick Blessing |
-| Collection rates | Pollen and honey per second, with separate precision settings from 2 to 6 digits |
+| Stingers | Once every 29.5 seconds, or three uses spaced 1.2 seconds apart per cycle |
+| Jelly Beans | Every 30.2 seconds |
+| Bloom Shaker | Every 3 minutes and 1 second |
+| Micro-Converter | Once when the red English “Pollen container full” notice appears in the lower right |
 
-The [full catalog](TRACKERS.md) includes 109 effect trackers and two collection rates. Tracking runs locally against the visible game HUD. The app uses the icon to identify an effect and the fill boundary to estimate time remaining. A dash means the boundary is unreadable. Some effects only show an icon or stack count because their duration varies.
+Timed items fire on activation when Roblox is in focus. Check your slots before enabling them. Only one mode can control a slot at a time. Hold the left mouse button to pause the auto clicker.
 
-**Try this layout** — Put your star timer above the cursor, Precision to the left, and honey per second below. Hide the rest for a clearer view of tokens.
+![Automation controls for slots, shortcuts and toggles](automation.png)
 
 ## Default keys
 
@@ -51,7 +48,11 @@ The [full catalog](TRACKERS.md) includes 109 effect trackers and two collection 
 | **F8** | Pause or resume keybinds |
 | **Ctrl + Alt + F12** | Stop automation and keybinds |
 
-Change shortcuts or add custom mappings in **Keybinds**. In **Automation**, choose a stinger slot from **1–7** and either one or three uses every **29.5 seconds**. The three-use burst spaces presses **1.2 seconds** apart. The schedule runs independently of visual detection. Hold the left mouse button to pause the auto clicker.
+Change shortcuts or add custom mappings in **Keybinds**. Use **Ctrl + F** in either tracker tab and **Esc** to clear a search.
+
+## How detection works
+
+BSS Utils reads the visible HUD locally. It estimates timers from the fill behind each icon. A dash means the boundary is unclear. Changes in UI scale, artwork or notification language can affect detection. The converter was tested against a sample notification at five sizes. Live results may vary.
 
 ## Laptop power controls
 
@@ -67,7 +68,7 @@ Power changes apply across Windows and persist after you exit. **Restore** retur
 
 ## References
 
-Effect names, timing references and icon samples come from the [Bee Swarm Simulator Wiki contributors](https://bee-swarm-simulator.fandom.com/wiki/Buffs_%26_Debuffs), including the [Nectar](https://bee-swarm-simulator.fandom.com/wiki/Nectar) and [Jelly Beans](https://bee-swarm-simulator.fandom.com/wiki/Jelly_Beans) pages. Reference images are cropped or simplified for small tiles and detection. Bee Swarm Simulator artwork belongs to its respective owners.
+Effect names, timing references and icon samples come from the [Bee Swarm Simulator Wiki contributors](https://bee-swarm-simulator.fandom.com/wiki/Buffs_%26_Debuffs), including the [Nectar](https://bee-swarm-simulator.fandom.com/wiki/Nectar) and [Jelly Beans](https://bee-swarm-simulator.fandom.com/wiki/Jelly_Beans) pages. See also the [passive ability reference](https://beeswarmsimulatorwiki.com/wiki/passive-abilities/). Reference images are cropped or simplified for small tiles and detection. Bee Swarm Simulator artwork belongs to its respective owners.
 
 ---
 
