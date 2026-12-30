@@ -1,21 +1,45 @@
-# 🐝 BSS Utils 2.0
+# 🐝 BSS Utils 2.3.0
 
 **A customizable Bee Swarm Simulator overlay for Windows x64** · English & Русский
 
 Keep your eyes on the field. Put a Gummy Star timer beside your cursor, pin honey per second to the edge of your screen, and see how close your next passive ability is to activating.
 
-**[Download BSS Utils 2.0 for Windows](https://github.com/kondrackijmark-alt/BSS-Utils/releases/download/v2.0/BSS-Utils-2.0.exe)** · [Release notes](https://github.com/kondrackijmark-alt/BSS-Utils/releases/tag/v2.0) · [163 trackers](TRACKERS.md) · [Default keys](#default-keys)
+**[Download BSS Utils 2.3.0 for Windows](https://github.com/kondrackijmark-alt/BSS-Utils/releases/download/v2.3.0/BSS-Utils-2.3.0.exe)** · [Release notes](https://github.com/kondrackijmark-alt/BSS-Utils/releases/tag/v2.3.0) · [163 trackers](TRACKERS.md) · [Default keys](#default-keys)
 
 ![Overlay with twelve selected trackers and individual field boosts](overlay.png)
 
 ## Set up your first overlay
 
 1. If an older version is running, choose **Settings → Exit BSS Utils**. Closing the window sends it to the tray.
-2. Run **BSS-Utils-2.0.exe** and open Bee Swarm Simulator in Roblox Player. No installer is required. Change the language in **Settings**.
+2. Run **BSS-Utils-2.3.0.exe** and open Bee Swarm Simulator in Roblox Player. No installer is required. Change the language in **Settings**.
 3. In **Overlay**, press **Ctrl + F** and type a field name in English or Russian. Pick its boost, its winds, or both. Each of the 18 fields has separate trackers.
 4. Click the gear to choose a position around your cursor or on the screen. Adjust size, background, stacks and timers individually. Use **Preview** to check the layout for five seconds.
 
 **On my HUD** lists your selections. You can set the precision of pollen and honey per second independently from 2 to 6 significant digits.
+
+## Type without triggering keybinds
+
+**Keybinds → Pause while typing** is on by default. Press **/** for chat or click a recognized input field. The search detector looks for a magnifying glass and the edges of the box near your click. You can move the inventory without teaching the utility a screen position.
+
+While typing, your shortcuts, clicker, automated items and Retro controls pause. **Enter**, **Esc** or a click outside the field resumes them. If a custom layout goes undetected, hold **Ctrl** while clicking the text box. You can turn the feature off in **Keybinds** if you use **/** as a game shortcut.
+
+![Keybinds with Pause while typing enabled and a sample custom mapping](keybinds.png)
+
+## Plan and record a boost
+
+In **Boosts → Boost list**, create a named configuration, choose the buffs to watch and set the size and side of the checklist. Each buff stays checked for 60 seconds after detection. The list shows **Ready** when all the buffs have been seen within that window.
+
+1. Open **Boosts → Boosts tracker** and switch on **Floating panel**.
+2. In Roblox, drag the timer to a convenient place. Press **Play** before farming and **Stop** when you finish.
+3. Open a saved session to see honey and pollen totals, average and peak rates, time to peak, per-minute results and time spent farming. Review every detected buff or filter for buffs lasting longer than three minutes.
+
+![Boosts tracker with an example session from a test run](boosts.png)
+
+Session reports are stored locally in `%LOCALAPPDATA%\BSS Utils\Boosts`. Totals are estimated from sampled rates. **Coverage** tells you how much of the session was measured. Keep Roblox in focus and the top bars visible. When a tiny rate is unreadable, the tracker can estimate honey per second from several consistent changes in the honey balance.
+
+## Retro Challenge
+
+Open **Retro Challenge** to configure enemy tracking, camera movement, automatic fire and movement assistance. Use the preview to check recognition on your display. Press **Esc** during play to stop Retro assistance.
 
 ## Follow passive abilities
 

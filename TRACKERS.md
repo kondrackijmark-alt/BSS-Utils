@@ -1,4 +1,4 @@
-# BSS Utils 2.0 · Tracker catalog
+# BSS Utils 2.3.0 · Tracker catalog
 
 [Back to setup](README.md)
 
